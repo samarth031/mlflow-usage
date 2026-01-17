@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/samar/Desktop/Projects/MLFlow/new_mlruns/738480956985321426/d991d04f513a40f1ac0d0b4c42b375bf/artifacts
+end_time: 1768412189550
+entry_point_name: ''
+experiment_id: '738480956985321426'
+lifecycle_stage: active
+run_id: d991d04f513a40f1ac0d0b4c42b375bf
+run_name: nimble-turtle-303
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768412187368
+status: 3
+tags: []
+user_id: samar
